@@ -37,6 +37,9 @@
 ## 3. 필요 기능
 
   - 로그인 : Naver, Kakao, Google 의 Social 로그인 API 
+    - Naver : https://developers.naver.com/products/login/api/api.md
+    - Kakao : https://developers.kakao.com/docs/latest/ko/kakaologin/rest-api
+    - Google : https://developers.google.com/identity/sign-in/android/sign-in?hl=ko
 
   - 차단 기능
     - 연락처에서 연락처 불러오기
