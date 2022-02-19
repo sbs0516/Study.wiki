@@ -51,7 +51,7 @@
     - 핸드폰 기본 전화 App 에서 전화를 걸 경우 해당 연락처를 읽어내고, 설정해둔 차단 연락처와 같을 시 전화 연결 강제 종료
       - https://source.android.com/devices/tech/connect/block-numbers?hl=ko -> 전화번호 차단 구현(수신만 차단?)
       - https://stackoverflow.com/questions/24955794/how-to-block-unblock-all-incoming-outgoing-calls-text-messages-in-android -> 전화/메시지의 수/발신 차단/차단해제 방법
-      - ~~https://stackoverflow.com/questions/7735287/blocking-outgoing-calls-and-texts-broadcastreceiver-or-service/7736025#7736025~~
+      - ~~https://stackoverflow.com/questions/7735287/blocking-outgoing-calls-and-texts-broadcastreceiver-or-service/7736025#7736025~~ -> 거의 같은 컨셉의 질문이었으나 답변 링크가 소멸
 
     - Message App 을 통해 문자를 발송하려고 할 경우 해당 연락처를 읽어내고, 설정해둔 차단 연락처와 같을 시 문자 발송 중단 후 해당 텍스트를 내역에 저장
       - https://stackoverflow.com/questions/7314823/block-sending-sms-in-android -> 문자 발신 차단은 미지원??
