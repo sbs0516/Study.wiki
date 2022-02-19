@@ -43,6 +43,8 @@
 
   - 차단 기능
     - 연락처에서 연락처 불러오기
+      - https://developer.android.com/training/contacts-provider/retrieve-names?hl=ko
+
     - CheckBox UI 의 Active 여부로 기능 활성/비활성화 선택
     - 핸드폰 기본 전화 App 에서 전화를 걸 경우 해당 연락처를 읽어내고, 설정해둔 차단 연락처와 같을 시 전화 연결 강제 종료
     - Message App 을 통해 문자를 발송하려고 할 경우 해당 연락처를 읽어내고, 설정해둔 차단 연락처와 같을 시 문자 발송 중단 후 해당 텍스트를 내역에 저장
