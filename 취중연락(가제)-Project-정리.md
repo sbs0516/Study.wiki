@@ -75,6 +75,8 @@
       - https://developer.android.com/training/sharing?hl=ko
       - https://milo-dev.tistory.com/3 -> 다른 App 으로 데이터 보내기 간단 예제(개인 블로그)
 
+      - 현실적으로 불가
+
     - 스마트폰 잠금화면의 배경화면을 강제로 변경하는 기능
       - https://stackoverflow.com/questions/2653954/how-to-set-android-lock-screen-image -> 안드로이드 잠금화면 이미지 설정. API 24 미만에서는 불가능      
 
