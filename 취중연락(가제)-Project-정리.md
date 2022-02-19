@@ -49,17 +49,18 @@
       - https://developer.android.com/guide/topics/ui/controls/checkbox?hl=ko
 
     - 핸드폰 기본 전화 App 에서 전화를 걸 경우 해당 연락처를 읽어내고, 설정해둔 차단 연락처와 같을 시 전화 연결 강제 종료
-      - 전화번호 차단 구현(수신만 차단?) : https://source.android.com/devices/tech/connect/block-numbers?hl=ko
-      - https://stackoverflow.com/questions/24955794/how-to-block-unblock-all-incoming-outgoing-calls-text-messages-in-android
+      - https://source.android.com/devices/tech/connect/block-numbers?hl=ko -> 전화번호 차단 구현(수신만 차단?)
+      - https://stackoverflow.com/questions/24955794/how-to-block-unblock-all-incoming-outgoing-calls-text-messages-in-android -> 전화/메시지의 수/발신 차단/차단해제 방법
       - ~~https://stackoverflow.com/questions/7735287/blocking-outgoing-calls-and-texts-broadcastreceiver-or-service/7736025#7736025~~
 
     - Message App 을 통해 문자를 발송하려고 할 경우 해당 연락처를 읽어내고, 설정해둔 차단 연락처와 같을 시 문자 발송 중단 후 해당 텍스트를 내역에 저장
       - https://stackoverflow.com/questions/7314823/block-sending-sms-in-android -> 문자 발신 차단은 미지원??
       - https://stackoverflow.com/questions/9579872/call-block-and-send-sms-back -> 전화 수신을 차단하고 발신자에게 문자 발송
+      - https://m.blog.naver.com/cosmosjs/221149013995 -> 문자 보내기 간단한 예제(개인 블로그)
 
     - 설정해둔 시간이 됐을 경우 App 을 백그라운드에서 활성화
       - JobScheduler : https://developer.android.com/reference/android/app/job/JobScheduler
-      - https://codechacha.com/ko/android-jobscheduler-and-jobservice/
+      - https://codechacha.com/ko/android-jobscheduler-and-jobservice/ -> JobScheduler로 백그라운드 작업 실행하는 방법(개인 블로그)
       - WorkManager : https://developer.android.com/topic/libraries/architecture/workmanager -> 이게 최신?? 이전의 모든 Android 백그라운드 작업 예약 API를 대체할 때 권장하는 API
 
   - 기록 탭
@@ -68,17 +69,19 @@
 
   - 설정 탭
     - 특정 데이터를 들고 외부 App 으로 연결하여 해당 데이터를 외부 App 에 전달 후 그 App 의 기능을 활용하는 기능(택시 자동 호출)
-      - 
+      - https://developer.android.com/training/sharing?hl=ko
+      - https://milo-dev.tistory.com/3 -> 다른 App 으로 데이터 보내기 간단 예제(개인 블로그)
 
     - 스마트폰 잠금화면의 배경화면을 강제로 변경하는 기능
-      
+      - https://stackoverflow.com/questions/2653954/how-to-set-android-lock-screen-image -> 안드로이드 잠금화면 이미지 설정. API 24 미만에서는 불가능      
 
     - 스마트폰 푸시 알림
       - https://developer.android.com/guide/topics/ui/notifiers/notifications?hl=ko
+      - https://8iggy.tistory.com/65 -> 특정 시간에 푸시알림 보내기 예제(개인 블로그)
 
     - 미리 설정해둔 연락처로 자동 문자 발송 기능
       - https://developer.android.com/reference/android/telephony/SmsManager
-      - https://m.blog.naver.com/cosmosjs/221149013995
+      - https://m.blog.naver.com/cosmosjs/221149013995 -> 문자 보내기 간단 예제(개인 블로그)
 
     - 서버에 저장된 데이터를 삭제하는 기능
 
