@@ -43,6 +43,7 @@
     - Naver : https://developers.naver.com/products/login/api/api.md
     - Kakao : https://developers.kakao.com/docs/latest/ko/kakaologin/rest-api
     - Google : https://developers.google.com/identity/sign-in/android/sign-in?hl=ko
+    - 로그인 기능은 추후에 추가. 일단 제외
 
   - 차단 기능
     - 연락처에서 연락처 불러오기
