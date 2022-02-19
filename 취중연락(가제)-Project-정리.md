@@ -67,6 +67,9 @@
       - WorkManager : https://developer.android.com/topic/libraries/architecture/workmanager -> 이게 최신?? 이전의 모든 Android 백그라운드 작업 예약 API를 대체할 때 권장하는 API
 
   - 기록 탭
+    - 로컬 데이터 저장
+      - https://developer.android.com/training/data-storage/room?hl=ko
+
     - 내역에 저장되어 있는 정보를 불러들여 팝업창 UI 에 전달하는 기능
       - 서버에 저장된 각 유저의 데이터를 parse 해서 이용
 
