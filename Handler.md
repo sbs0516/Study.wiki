@@ -23,8 +23,40 @@
 `run()` | Message Queue 에서 Looper 가 꺼낸 Runnable 객체를 실행
 `handleMessage()` | Message Queue 에서 Looper 가 꺼낸 Message 를 UI 에 전달
 
+<br>
+<br>
 
 ![Handler](https://user-images.githubusercontent.com/78402243/155556708-791ac746-afc0-4246-8246-494207d863fb.png)
 
+## Ⅲ. Handler 의 생성자
 
+  - Handler() `@Deprecated`
+  - Handler(Handler.Callback callback) `@Deprecated`
+  - Handler(Looper looper)
+  - Handler(Looper looper, Handler.Callback callback)
+  
+  - Handler 는 Looper 와 연결되어 있고, 결국 기본 생성자는 생성자를 호출하는 Thread 의 Looper 를 사용하겠다는 것을 의미함
+    - Main Thread 의 Looper 는 앱 프로세스가 시작할 때 ActivityThread 에서 생성됨
 
+※ Background Thread 에서 Handler 기본 생성자를 사용하려면? Looper 가 필요
+~~~
+val handler = Handler()
+handler.postDelayed({
+    //TO DO
+})
+~~~
+  - 위 코드는 Looper 가 준비되어 있지 않음
+~~~
+val handler = Handler()
+Looper.prepare()
+handler.postDelayed({
+    //TO DO
+})
+Looper.loop()
+~~~
+  - 위 코드처럼 Looper 를 준비해줘야 오류가 나지 않음
+
+## Ⅳ. Message 와 Message Queue
+  - Message Queue 는 ArrayBlockingQueue보다는 LinkedBlockingQueue에 가까움
+    - ArrayBlockingQueue : 배열에 노드를 추가하는 방식
+    - LinkedBlockingQueue : 변수에 다음 노드에 대한 링크를 가지는 방식
