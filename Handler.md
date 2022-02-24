@@ -54,7 +54,7 @@ handler.postDelayed({
 })
 Looper.loop()
 ~~~
-  - 위 코드처럼 Looper 를 준비해줘야 오류가 나지 않음
+  - 위 코드처럼 Looper 를 준비해줘야 오류가 나지 않음(?) -> <u>확인 필요</u>
 
 ## Ⅳ. Message 와 Message Queue
   - Message Queue 는 ArrayBlockingQueue보다는 LinkedBlockingQueue에 가까움
@@ -71,11 +71,22 @@ Looper.loop()
   - obtain() 메소드
     - Message 를 생성할 때는 Object Pool 에서 가져오는 Message.obtain() 메소드나 Handler의 obtainMessage() 메소드 사용을 권장
     - Handler 의 obtainMessage() 는 Message.obtain() 을 다시 호출함
+
 ~~~
 public final Message obtainMessage(int what, int arg1, int arg2, @Nullable Object obj) {
         return Message.obtain(this, what, arg1, arg2, obj);
     }
 ~~~
+~~~
+오브젝트 풀은 Message에 정적 변수로 있고(여기서도 링크로 연결됨) Message를 최대 50개까지 저장  
+그리고 Looper.loop() 메소드에서 Message를 처리하고 나서 recycleUnChecked() 메소드를 통해 Message를 다시 초기화해서 재사용  
+오브젝트 풀이 최대 개수에 도달하지 않았다면 오브젝트 풀에 Message를 추가한다.  
+new Message()와 같이 기본 생성자로 생성해서 값을 채워도 동작에는 문제가 없어 보이지만 Message 처리가 끝나면 불필요하게 풀에 Message를 추가하면서 금방 풀의 최대 개수에 이름
+Message를 풀에서 가져와서(여분이 없으면 새로 생성) 풀에 돌려줘야지 따로 생성해서 풀에 돌려주면 자원이 낭비됨  
+Handler 에서 Message를 처리하는 게 아니라, 값을 전달하기 위한 용도로 Message를 대신 사용해서 주고받는 경우에만 Message 기본 생성자를 사용할 것
+~~~
+
+  - `obtain() 은 아직 이해가 부족함. 조금 더 자세한 공부가 필요. 위 박스 안의 내용이 이해가 어려움`
 
 
 ※ 참고 자료
