@@ -60,3 +60,24 @@ Looper.loop()
   - Message Queue 는 ArrayBlockingQueue보다는 LinkedBlockingQueue에 가까움
     - ArrayBlockingQueue : 배열에 노드를 추가하는 방식
     - LinkedBlockingQueue : 변수에 다음 노드에 대한 링크를 가지는 방식
+
+  - Message 클래스는 다섯 개의 변수를 갖고, Message 를 만들 때 이 변수에 값을 넣음(private 변수도 여러 개 있음)
+    - public int what;
+    - public int arg1;
+    - public int arg2;
+    - public Object obj;
+    - public Messenger replyTo;
+  - post(), sendXxx() 메소드에서 실행 시간(what)이 전달되고, 나중에 호출한 것이라도 타임 스탬프가 앞서면 큐 중간에 삽입됨
+  - obtain() 메소드
+    - Message 를 생성할 때는 Object Pool 에서 가져오는 Message.obtain() 메소드나 Handler의 obtainMessage() 메소드 사용을 권장
+    - Handler 의 obtainMessage() 는 Message.obtain() 을 다시 호출함
+~~~
+public final Message obtainMessage(int what, int arg1, int arg2, @Nullable Object obj) {
+        return Message.obtain(this, what, arg1, arg2, obj);
+    }
+~~~
+
+
+※ 참고 자료
+  - https://brunch.co.kr/@mystoryg/84
+  - https://junghun0.github.io/2019/09/07/android-thread-handler/
