@@ -6,7 +6,7 @@
 
     - 앱은 하나의 Process 위에서 여러 개의 (Multi) Thread 가 움직이는 구조
     - 그러나 Multi Thread 로 UI 를 업데이트할 경우 교착/경합 등 여러 이상현상이 발생할 수 있으므로, UI 는 Main Thread 에서만 작업할 수 있도록 허용함
-    - Activity, Service, Broadcast Receiver, Application 등 컴포넌트의 생명주기 메소드와 그 안의 메소드 호출은 Main Thread 에서 실행
+    - Activity, Service, Broadcast Receiver, Application 같은 컴포넌트의 생명주기 메소드와 그 안의 메소드 호출은 Main Thread 에서 실행
     - ex) onCreate 에서 동작하는 메소드는 Main Thread 에서 동작함
     - Main Thread 는 UI 를 업데이트하는 작업이 진행되는 Thread 이기 때문에 에서는 동작이 오래 걸리면 안 됨
     - 시간이 걸리는 작업은 Worker Thread 에서 처리 후 Handler 를 통해 Main Thread 로 전달
