@@ -2,6 +2,10 @@
 
 ### 1. Handler에서 sendDelayed 가 처리되는 방식
 
+  - delayed 된 Message 나 Runnable 객체는 단일 스레드의 특성 때문에 정확한 delayTime 을 보장 받지 못 함
+    - MessageQueue 에서 먼저 꺼낸 Message(Runnable) 처리가 오래 걸리면 당연히 그만큼 실행이 늦어짐
+    - 먼저 들어간 Message 의 처리가 500ms 걸린다면, delayed 된 Message 는 적어도 500ms 이후로 로그가 남게 됨
+
 ### 2. Thread
   - Thread ?
     - 애플리케이션이 시작됐을 때 시스템이 생성하며, 이를 기본 Thread 라고 함
@@ -75,6 +79,8 @@
   - 그러나 백그라운드에서 Handler 를 설정하려면 여러 가지를 세팅하고 스레드의 동작을 구현해야 함 -> 이 과정을 간편하게 해주는 것이 HandlerThread
 
 ### 4. Handler를 활용한 Race Condition 회피 방법은?
+
+  - HandlerThread 를 활용하여 백그라운드에서 작업 후, Handler 를 이용해서 기본 스레드로 post / sendMessage ?
 
 
 ※ 참고 자료
