@@ -69,7 +69,10 @@
    
 
 ### 3. HandlerThread
-  - 어떨때 쓰는가?
+  - HandlerThread 란, Thread class를 상속하고 내부에서 Looper.preapare()과 Looper.loop()를 실행하는 Looper 스레드. 작업스레드도 Looper와 MessageQueue 를 갖게 함
+  - 애플리케이션은 기본적으로 싱글 스레드(기본 스레드)를 지원하지만, 기본 스레드로만 작업을 하다보면 성능의 문제가 발생함
+  - 그렇기 때문에, UI 작업 외에 시간이 걸리는 작업은 백그라운드 스레드에서 수행한 후 Handler 를 사용하여 기본 스레드로 보내서 처리
+  - 그러나 백그라운드에서 Handler 를 설정하려면 여러 가지를 세팅하고 스레드의 동작을 구현해야 함 -> 이 과정을 간편하게 해주는 것이 HandlerThread
 
 ### 4. Handler를 활용한 Race Condition 회피 방법은?
 
@@ -82,3 +85,5 @@
   - https://jwprogramming.tistory.com/12 : Deadlock 개념과 회피/예방법
   - https://developer.android.com/topic/performance/vitals/anr?hl=ko : ANR
   - https://en.wikipedia.org/wiki/Deadlock_prevention_algorithms : 교착 상태 방지 알고리즘
+  - https://www.blueswt.com/45 : HandlerThread 의 활용
+  - https://medium.com/@logishudson0218/%EB%B0%B1%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EC%8A%A4%EB%A0%88%EB%93%9C-21300a8a163b : 백그라운드 스레드
