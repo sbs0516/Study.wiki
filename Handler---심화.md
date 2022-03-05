@@ -6,6 +6,9 @@
     - MessageQueue 에서 먼저 꺼낸 Message(Runnable) 처리가 오래 걸리면 당연히 그만큼 실행이 늦어짐
     - 먼저 들어간 Message 의 처리가 500ms 걸린다면, delayed 된 Message 는 적어도 500ms 이후로 로그가 남게 됨
 
+![postDelayed](https://user-images.githubusercontent.com/78402243/156883665-e79b67ca-bdd3-4a29-b0ab-ac5e4177faf7.png)
+
+
 ### 2. Thread
   - Thread ?
     - 애플리케이션이 시작됐을 때 시스템이 생성하며, 이를 기본 Thread 라고 함
