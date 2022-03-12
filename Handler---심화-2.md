@@ -74,9 +74,11 @@
 
     - 연습 샘플코드 (http://happinessoncode.com/2017/10/05/java-object-wait-and-notify/ -> 해당 블로그 참고한 BlockingQueue 연습)
 
+![화면 캡처 2022-03-12 215038](https://user-images.githubusercontent.com/78402243/158018653-62a1f536-4313-4117-9858-2630aa831418.png)
+
 ![화면 캡처 2022-03-12 215100](https://user-images.githubusercontent.com/78402243/158018648-071ca1c6-5926-4ac3-8a50-17f7afe13597.png)
 
-![화면 캡처 2022-03-12 215038](https://user-images.githubusercontent.com/78402243/158018653-62a1f536-4313-4117-9858-2630aa831418.png)
+
 
    
   - 핸들러 쓰레드의 활용한 동기화 샘플 코드
