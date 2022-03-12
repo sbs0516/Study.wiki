@@ -5,8 +5,8 @@
 
 ### 2. Theard 동기화 방법
 
-  - Mutex
-  - Semaphore
+  1. Mutex
+  2. Semaphore
 
 
 ### 3. 실제 업무에서 활용하는 동기화
