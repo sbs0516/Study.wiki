@@ -59,6 +59,15 @@
 ## Ⅲ. 실제 업무에서 활용하는 동기화
 
   - Java - synchronized 샘플코드
+    - Not-Synchronized : 각 스레드가 따로 동작하여 최종 결과가 20을 넘음
+![image](https://user-images.githubusercontent.com/78402243/158015522-aad1dd2b-268d-45f8-9b2a-97a0c3a6aa08.png)
+    - Synchoronized : 동기화 하여 공유 데이터에 접근을 안전하게 함(Thread-safe)
+![image](https://user-images.githubusercontent.com/78402243/158015557-67d51827-0a00-4690-9932-b8a229b386e2.png)
+
+
+
+
+
   - Java - Object.wait()  Object.notify()    Object.notifyAll()
   - 핸들러 쓰레드의 활용한 동기화 샘플 코드
 
