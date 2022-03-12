@@ -64,11 +64,14 @@
     - Synchoronized : 동기화 하여 공유 데이터에 접근을 안전하게 함(Thread-safe)
 ![image](https://user-images.githubusercontent.com/78402243/158015557-67d51827-0a00-4690-9932-b8a229b386e2.png)
 
+  - Java - Object.wait(), Object.notify(), Object.notifyAll()
 
+    - **<u>공통사항 : 호출하는 스레드가 반드시 고유 락을 갖고 있어야 함 -> synchronized 블록 내에서 호출되어야 함</u>**
 
-
-
-  - Java - Object.wait()  Object.notify()    Object.notifyAll()
+    - Object.wait() : 갖고 있던 고유 락을 해제하고, 스레드를 잠들게 함
+    - Object.notify() : 잠들어 있던 스레드 중 임의로 하나를 골라 깨움
+    - Object.notifyAll() : 호출로 잠들어 있던 스레드 모두 깨움
+   
   - 핸들러 쓰레드의 활용한 동기화 샘플 코드
 
 ※ 참고 자료
