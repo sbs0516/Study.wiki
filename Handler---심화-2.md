@@ -72,9 +72,9 @@
     - Object.notify() : 잠들어 있던 스레드 중 임의로 하나를 골라 깨움
     - Object.notifyAll() : 호출로 잠들어 있던 스레드 모두 깨움
 
-    - 연습 샘플코드 (http:/
+    - 연습 샘플코드 (http://happinessoncode.com/2017/10/05/java-object-wait-and-notify/ -> 해당 블로그 참고한 BlockingQueue 연습)
+
 ![화면 캡처 2022-03-12 215100](https://user-images.githubusercontent.com/78402243/158018648-071ca1c6-5926-4ac3-8a50-17f7afe13597.png)
-/happinessoncode.com/2017/10/05/java-object-wait-and-notify/ -> 해당 블로그 참고한 BlockingQueue 연습)
 
 ![화면 캡처 2022-03-12 215038](https://user-images.githubusercontent.com/78402243/158018653-62a1f536-4313-4117-9858-2630aa831418.png)
 
