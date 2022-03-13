@@ -104,7 +104,9 @@
 
 
    
-  - 핸들러 쓰레드의 활용한 동기화 샘플 코드
+  - HandlerThread 를 활용한 동기화 샘플 코드
+<img width="635" alt="handlerThreadSample" src="https://user-images.githubusercontent.com/78402243/158060051-94d7aef2-4835-41d6-84c0-ced7a445b92f.png">
+
 
 ※ 참고 자료
   - https://jwprogramming.tistory.com/13 : 세마포어와 뮤텍스
