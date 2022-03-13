@@ -2,6 +2,29 @@
 
 ## Ⅰ. Handler Delayed 실제 코드가 동작하는 방식
 
+<img width="185" alt="sendDelayed" src="https://user-images.githubusercontent.com/78402243/158057888-aecceb9c-a95b-4472-8301-83f191c92973.png">
+
+  - sendDelayed() -> sendMessageDelayed()
+<img width="529" alt="sendMessageDelayed" src="https://user-images.githubusercontent.com/78402243/158057928-5e64079f-7a32-41f8-9db9-16face5a5a00.png">
+
+  - sendMessageDelayed() -> sendMessageAtTime()
+<img width="464" alt="sendAtTime" src="https://user-images.githubusercontent.com/78402243/158057962-d6050482-761a-47cf-a70c-a06e3ec1c250.png">
+
+  - sendMessageAtTime() -> Handler.enqueMessage()
+<img width="502" alt="enqueueMessage" src="https://user-images.githubusercontent.com/78402243/158058046-7f928590-30c3-4ef9-924f-fb8b20f2dfce.png">
+
+  - Handler.enqueMessage() -> MessageQueue.enqueMessage()
+<img width="374" alt="MessageQueue_enqueueMessage" src="https://user-images.githubusercontent.com/78402243/158058081-9118b3c3-8eb9-48b4-82c8-d16056d7d5ac.png">
+
+    - 새로 받아온 Messgae(msg) 의 handler(this) 가 있는지 검토 -> 없으면 Exception
+    - msg 가 사용된 적이 있는지(isInUse()) 검토 -> 있으면 Exception
+    - Thread 가 종료 되었는지(mQuitting) 검토 -> 종료 됐으면 Exception -> Message 변수 초기화(recycle() -> recycleUnchecked())
+    - msg.when 으로 새로 받아온 msg 의 when(delayed) 입력
+    - Message p = mMessages -> p 변수에 기존 Message 입력
+    - p 가 없거나, when 이 0 이거나, when 이 p 의 when 보다 짧으면 -> p 는 msg 의 다음 Message 로, msg 는 기존 message 위치로 이동 
+    - p 가 있고, when 이 0 이 아니고, when 이 p 의 when 보다 길거나 같으면 -> Message 들의 순서 교환 작업 실시 (for 문)
+    - Message 들을 순서대로 검토하면서, 새로 받아온 msg 의 when 보다 짧거나 다음 message 가 없을 경우 msg 의 위치 설정
+
 
 ## Ⅱ. Theard 동기화 방법
 
