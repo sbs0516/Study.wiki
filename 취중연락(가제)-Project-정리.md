@@ -1,8 +1,5 @@
 ### 취중연락(가제) Project 정리
 ---
-## 0. 취중연락(가제) Proto
-
-  - https://pr.to/NOSOP5/
 
 ## 1. 목적 
 
