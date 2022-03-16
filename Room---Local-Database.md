@@ -23,3 +23,13 @@
 
   - 사용 : databaseBuilder 를 이용하여 데이터베이스 인스턴스 생성(Fragment 에서는 as activity 로 context 불러올 필요가 있음?)
 ![image](https://user-images.githubusercontent.com/78402243/158622293-894b4e20-6de8-47bf-acbf-eba96558a89d.png)
+
+Ⅲ. Room 항목을 사용하여 데이터 정의
+
+  - 항목 분석 : Room 항목에는 기본 키를 구성하는 하나 이상의 열을 비롯하여 데이터베이스의 상응하는 테이블에 있는 각 열의 필드가 포함되어 있음
+
+  - 기본 키 정의 : 각 Room 항목은 상응하는 데이터베이스 테이블의 각 행을 고유하게 식별하는 기본 키를 정의해야 함
+    `※ Room에서 항목 인스턴스에 자동 ID를 할당하게 하려면 @PrimaryKey의 autoGenerate 속성을 true로 설정`
+![image](https://user-images.githubusercontent.com/78402243/158630918-0cf140d6-1034-43f9-bdda-33a8c7c531cf.png)
+
+Ⅳ. Room DAO 를 사용하여 데이터 액세스
