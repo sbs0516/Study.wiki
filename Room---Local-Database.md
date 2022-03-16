@@ -32,4 +32,6 @@
     `※ Room에서 항목 인스턴스에 자동 ID를 할당하게 하려면 @PrimaryKey의 autoGenerate 속성을 true로 설정`
 ![image](https://user-images.githubusercontent.com/78402243/158630918-0cf140d6-1034-43f9-bdda-33a8c7c531cf.png)
 
+  `※ 더 자세한 기능은 필요 시 다시 한번 공부할 수 있도록 대비`
+
 Ⅳ. Room DAO 를 사용하여 데이터 액세스
