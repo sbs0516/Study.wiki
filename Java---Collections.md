@@ -42,6 +42,11 @@ LinkedList 는 이러한 배열의 단점을 해결하기 위해 나옴. 삽입�
     - indexOf() : Vector 내 Data 검색 -> index 반환
     - contains() : Data 존재 유무 확인
 
+`※ ArrayList 와 Vector 의 차이`
+
+![image](https://user-images.githubusercontent.com/78402243/159121122-f3a8b6f0-82d1-4870-886b-39f5e0a87225.png)
+
+
   - ArrayList : 동기화를 보장하지 않으며, 배열에 동적 메모리 증가 기능을 구현한 클래스
 
     - add() : Data 삽입
