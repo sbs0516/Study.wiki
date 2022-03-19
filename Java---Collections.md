@@ -94,10 +94,17 @@ LinkedList 는 이러한 배열의 단점을 해결하기 위해 나옴. 삽입�
 
 ### 3. LinkedHashSet VS LinkedHashMap
 
-  - LinkedHashSet : 
-  - LinkedHashMap : 
+  - LinkedHashSet : 내부적으로 LinkedHashMap 을 사용함. LinkedHashSet -> HashSet -> LinkedHashMap -> HashMap
+  - LinkedHashMap : key-value 값을 Data 로 한다는 점이 LinkedHashSet 과 다름. 마찬가지로 순서를 보장함
 
 ### 4. TreeSet VS TreeMap
+
+  - TreeSet : 하나의 노드에 value 와 두 개의 자식 노드를 참조하기 위한 두 개의 변수로 구성되어 있음. Data 입력 시 부모값과 비교해서 낮은 건 왼쪽, 높은 건 오른쪽으로 자동 정렬됨
+![image](https://user-images.githubusercontent.com/78402243/159119927-62a6c236-2e6d-4a26-9011-f3b7316e62cc.png)
+
+  - TreeMap : key 와 value 가 저장된 Map.Entry 를 사용. key 값을 비교하여 순서 정렬
+![image](https://user-images.githubusercontent.com/78402243/159119933-93dead83-edd4-4e6f-8a7b-fafee50d2c83.png)
+
 
 
 - 각각 그림을 찾아서 붙여넣고 이해 + Android Dev 페이지에 나온 설명도 함께 이해
