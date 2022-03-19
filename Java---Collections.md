@@ -1,8 +1,8 @@
 # Java의 Collections
-Ⅰ. Java Collection Framework 의 상속 기본 구조
+## Ⅰ. Java Collection Framework 의 상속 기본 구조
 ![image](https://user-images.githubusercontent.com/78402243/159115129-4c3f4ba8-5611-433f-a737-f698bf059fdd.png)
 
-Ⅱ. List, Map, Set 의 기본 이해
+## Ⅱ. List, Map, Set 의 기본 이해
 
 인터페이스 | 구현 클래스 | 특징
 ---|:---:|---:
@@ -10,7 +10,7 @@ List | LinkedList, Stack, Vector, ArrayList | 순서가 있고 중복을 허용�
 Set | HashSet, TreeSet | 순서가 없고 중복을 허용하지 않음(중복되지 않는 데이터를 찾을 때 자주 활용). 검색 속도가 빠르고 Index 대신 iterlator 를 사용
 Map | HashMap, TreeMap, HashTable, Properties| key 와 Value 의 한쌍으로 이루어지는 데이터의 집합. Key 값의 중복을 허용하지 않고 순서가 없음. 검색 속도가 빠르고 Index 대신 iterlator 를 사용
 
-1. List
+### 1. List
 
   - LinkedList : 양방향 포인터 구조로 데이터의 삽입/삭제가 빠르지만 ArrayList 보다 검색 속도는 느림
     - 단일 연결리스트 : 각 노드에 자료 공간과 하나의 포인터 공간이 있고, 각 노드의 포인터는 다음 노드를 가리킴
@@ -50,7 +50,7 @@ LinkedList 는 이러한 배열의 단점을 해결하기 위해 나옴. 삽입�
     - contains() : Data 의 존재 유무 확인
     - size() : ArrayList 의 요소 개수를 얻어낼 때 사용
 
-2. Set
+### 2. Set
 
   - HashSet : 인스턴스의 hash 값을 기준으로 저장하기 때문에 순서를 보장하지 못 함. Null 을 허용하며 TreeSet 보다 삽입/삭제가 빠름
 
@@ -64,7 +64,7 @@ LinkedList 는 이러한 배열의 단점을 해결하기 위해 나옴. 삽입�
 
   - TreeSet : 이진 탐색 트리 기반. 데이터가 오름차순으로 정렬되며, 삽입/삭제는 느리지만 검색/정렬이 빠름
 
-3. Map : List, Set 은 순서나 집합의 개념이라면 Map 은 검색의 개념이 추가된 인터페이스
+### 3. Map : List, Set 은 순서나 집합의 개념이라면 Map 은 검색의 개념이 추가된 인터페이스
 
   - HashMap : key 값에 중복이 없고 순서를 보장하지 않음. Null 을 허용하며 검색이 가장 뛰어남
 
@@ -80,7 +80,7 @@ LinkedList 는 이러한 배열의 단점을 해결하기 위해 나옴. 삽입�
     - put() : Data 삽입
     - get() : Data 추출, argument 값은 key 사용
 
-Ⅲ. 주요 클래스 비교
+## Ⅲ. 주요 클래스 비교
 
 1. ArrayList VS LinkedList
 
