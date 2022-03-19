@@ -113,5 +113,10 @@ LinkedList 는 이러한 배열의 단점을 해결하기 위해 나옴. 삽입�
 
 ## Ⅳ. Collection의 공간 할당 방식
 
+  - Array : 
+  - List : 
+  - Set : 
+  - Map : 
+
 - HashSet과 LinkedHashSet의 차이. 각각 언제 쓰면 좋을까
 - HashMap과 LinkedHashMap의 차이. 각각 언제 쓰면 좋을까
