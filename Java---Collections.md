@@ -113,10 +113,16 @@ LinkedList 는 이러한 배열의 단점을 해결하기 위해 나옴. 삽입�
 
 ## Ⅳ. Collection의 공간 할당 방식
 
-  - Array : 
-  - List : 
-  - Set : 
-  - Map : 
+  - ArrayList : 최초 10 사이즈의 배열 생성 후, Data 갯수가 더 많아지면 1.5배의 배열을 새로 생성하여 Data 를 옮긴 후 기존 배열 삭제
+
+![image](https://user-images.githubusercontent.com/78402243/159121789-dde46771-79f3-4658-886b-3f3b68f59022.png)
+
+  - Set, Map : put() -> putVal() -> resize() 로 넘어가면서 Capacity 확장
+
+![image](https://user-images.githubusercontent.com/78402243/159122920-2f29f02d-72dc-469f-ad8e-68bca35bae45.png)
+
+![image](https://user-images.githubusercontent.com/78402243/159122928-3fbf0416-a4d0-4e1d-8e01-4d4963084929.png)
+
 
 - HashSet과 LinkedHashSet의 차이. 각각 언제 쓰면 좋을까
 - HashMap과 LinkedHashMap의 차이. 각각 언제 쓰면 좋을까
