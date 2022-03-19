@@ -106,8 +106,7 @@ LinkedList 는 이러한 배열의 단점을 해결하기 위해 나옴. 삽입�
 ![image](https://user-images.githubusercontent.com/78402243/159119933-93dead83-edd4-4e6f-8a7b-fafee50d2c83.png)
 
 
+## Ⅳ. Collection의 공간 할당 방식
 
-- 각각 그림을 찾아서 붙여넣고 이해 + Android Dev 페이지에 나온 설명도 함께 이해
-- Collection의 공간 할당 방식
 - HashSet과 LinkedHashSet의 차이. 각각 언제 쓰면 좋을까
 - HashMap과 LinkedHashMap의 차이. 각각 언제 쓰면 좋을까
