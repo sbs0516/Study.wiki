@@ -82,13 +82,22 @@ LinkedList 는 이러한 배열의 단점을 해결하기 위해 나옴. 삽입�
 
 ## Ⅲ. 주요 클래스 비교
 
-1. ArrayList VS LinkedList
+### 1. ArrayList VS LinkedList
+  
+  - ArrayList : 단방향 포인터 구조로 순차 접근에 유리하며 배열을 기반으로 데이터를 저장함 -> Data 의 삽입/삭제가 느리고 검색이 빠름
+  - LinkedList : 양방향 포인터 구조로 삽입할 노드의 이전과 다음 노드의 포인터를 연결하여 데이터를 저장 -> Data 의 삽입/삭제가 빠르고 검색이 느림
 
-2. HashSet VS HashMap
+### 2. HashSet VS HashMap
 
-3. LinkedHashSet VS LinkedHashMap
+  - HashSet : Set Interface 를 구현. 객체 형식으로 Data 를 저장하며 중복 Data 를 허용하지 않음. equal(), hashCode() 메소드를 구현하여 중복 검사
+  - HashMap : Map Interface 를 구현. key-value 형식으로 Data 를 저장하며 중복 key 값을 허용하지 않음. 동기화가 보장되지 않음
 
-4. TreeSet VS TreeMap
+### 3. LinkedHashSet VS LinkedHashMap
+
+  - LinkedHashSet : 
+  - LinkedHashMap : 
+
+### 4. TreeSet VS TreeMap
 
 
 - 각각 그림을 찾아서 붙여넣고 이해 + Android Dev 페이지에 나온 설명도 함께 이해
