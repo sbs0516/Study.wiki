@@ -25,6 +25,11 @@ LinkedList 는 이러한 배열의 단점을 해결하기 위해 나옴. 삽입�
 따라서, 상황에 따라서 배열과 LinkedList 를 알맞게 사용하는 것이 중요
 ~~~
 
+~~~
+ArrayList 는 원래 Doubling 이었으나, 내부 코드 확인해보니 1.5배로 바뀌었다.
+코틀린에서는 List 를 많이 씀
+~~~
+
   - Stack : Data 의 삽입/추출이 후입선출(LIFO) 구조로 되어 있음
 
     - push() : Data 삽입
