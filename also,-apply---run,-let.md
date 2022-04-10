@@ -41,12 +41,6 @@ inline fun <T> T.apply(block: T.() -> Unit): T {
 }
 ```
 
-```kotlin
-inline fun <T> T.also(block: (T) -> Unit): T {
-    block(this)
-    return this
-}
-```
 ex)
 ```kotlin
 val peter = Person().apply {
